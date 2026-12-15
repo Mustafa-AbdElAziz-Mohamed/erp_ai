@@ -1,5 +1,7 @@
 # 🔍 Predictive Analytics — Employee Attrition
 
+[![CI](https://github.com/Mustafa-AbdElAziz-Mohamed/erp_ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Mustafa-AbdElAziz-Mohamed/erp_ai/actions/workflows/ci.yml)
+
 ## What This Project Does
 Predicts whether an employee is likely to leave the company using machine learning.  
 Two models are compared: **Random Forest** and **Gradient Boosting (XGBoost-style)**.
