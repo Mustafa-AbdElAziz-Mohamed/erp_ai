@@ -3,7 +3,7 @@ Predictive Analytics — Employee Attrition Prediction
 ======================================================
 Author  : Mustafa Abdelaziz
 Goal    : Predict whether an employee will leave the company (attrition)
-Models  : Random Forest  +  Gradient Boosting (XGBoost-style)
+Models  : Random Forest  +  Gradient Boosting (scikit-learn)
 Dataset : Synthetic HR dataset (generated for demonstration)
 """
 
@@ -17,14 +17,13 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-from sklearn.model_selection import train_test_split, cross_val_score, GridSearchCV
+from sklearn.model_selection import train_test_split, cross_val_score
 from sklearn.ensemble import RandomForestClassifier, GradientBoostingClassifier
-from sklearn.preprocessing import LabelEncoder, StandardScaler
+from sklearn.preprocessing import LabelEncoder
 from sklearn.metrics import (
     accuracy_score, classification_report,
     confusion_matrix, roc_auc_score, roc_curve
 )
-from sklearn.pipeline import Pipeline
 import warnings
 warnings.filterwarnings('ignore')
 
@@ -212,7 +211,7 @@ print(f"  CV Std     : {cv_scores.std():.4f}")
 # STEP 8: Gradient Boosting (XGBoost alternative)
 # ─────────────────────────────────────────
 print("\n" + "=" * 55)
-print("  STEP 8 — Gradient Boosting (XGBoost-style)")
+print("  STEP 8 — Gradient Boosting (scikit-learn)")
 print("=" * 55)
 
 gb_model = GradientBoostingClassifier(

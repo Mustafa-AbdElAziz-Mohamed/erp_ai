@@ -31,7 +31,7 @@ Raw Data → EDA → Feature Engineering → Train/Test Split
 ## How to Run
 
 ```bash
-pip install scikit-learn pandas numpy matplotlib seaborn
+pip install -r requirements.txt
 python predict.py
 ```
 
@@ -49,6 +49,9 @@ python predict.py
 - **Feature Importance**: which features matter most for the prediction
 
 ## Results
+
+> **Data disclosure:** the dataset is synthetic and the attrition labels are generated from a hand-written formula over the same features the models train on, so these metrics largely measure re-learning that formula — they are a pipeline demonstration, not evidence of real-world predictive performance. Gradient Boosting here is scikit-learn's `GradientBoostingClassifier`, not XGBoost.
+
 | Model | Accuracy | AUC |
 |---|---|---|
 | Random Forest | ~85% | ~0.90 |
